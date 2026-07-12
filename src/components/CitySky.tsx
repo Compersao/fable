@@ -23,7 +23,7 @@ export default function CitySky({ sky, cityLabel, slug }: Props) {
         setHighlight(true);
       }
     } catch {
-      // sem sessionStorage, sem realçe — o céu continua inteiro
+      // sem sessionStorage, sem realce — o céu continua inteiro
     }
   }, [slug]);
 
