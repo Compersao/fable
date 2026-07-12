@@ -4,7 +4,9 @@
   "private": true,
   "description": "Constelação — plataforma de pertencimento para a comunidade não-monogâmica brasileira. Um projeto da Compersão.",
   "scripts": {
+    "predev": "node scripts/fetch-municipios.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/fetch-municipios.mjs",
     "build": "next build",
     "start": "next start",
     "test": "vitest run",
